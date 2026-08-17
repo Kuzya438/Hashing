@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ivank\\Documents\\Netologya\\Lesson 6\\Task 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC509F49-F7E8-4CAE-87D6-6CFF09C02C32}|Task 1.vcxproj|C:\\Users\\ivank\\Documents\\Netologya\\Lesson 6\\Task 1\\Task 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FC509F49-F7E8-4CAE-87D6-6CFF09C02C32}|Task 1.vcxproj|solutionrelative:Task 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Task 1.cpp",
+              "DocumentMoniker": "C:\\Users\\ivank\\Documents\\Netologya\\Lesson 6\\Task 1\\Task 1.cpp",
+              "RelativeDocumentMoniker": "Task 1.cpp",
+              "ToolTip": "C:\\Users\\ivank\\Documents\\Netologya\\Lesson 6\\Task 1\\Task 1.cpp",
+              "RelativeToolTip": "Task 1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-08-17T13:30:29.924Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
